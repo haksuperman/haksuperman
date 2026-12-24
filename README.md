@@ -17,12 +17,9 @@
 클라우드 인프라와 네트워크·보안을 구축하고 운영합니다. Kubernetes 클러스터 구축과 관리형 Kubernetes의 버전 업그레이드, Node Cycling 등 유지보수를 수행하며 운영 중 발생하는 문제의 원인을 분석합니다.
 
 #### ⚙️ On the automation side,
-클라우드 운영과 팀 업무에서 반복되는 일을 줄이는 도구를 만듭니다.
-
-- **클라우드 운영 자동화**: Python과 클라우드 SDK로 리소스 현황 정리와 테스트 환경 관리에 필요한 도구를 만듭니다.
-- **팀 업무 자동화**: n8n과 AI를 Jira에 연결한 [OpsFlow](https://github.com/haksuperman/opsflow-repo)를 구축해, 고객 요청의 접수부터 후속 조치까지 팀이 한곳에서 관리하도록 운영합니다.
-
-개발에는 Claude Code와 Codex를 활용하고, 개인 AI Agent 시스템도 구축하고 운영합니다.
+Python과 클라우드 SDK로 리소스 현황 정리와 테스트 환경 관리에 필요한 도구를 만듭니다.  
+팀의 이슈 관리에는 n8n과 AI를 Jira에 연결한 [OpsFlow](https://github.com/haksuperman/opsflow-repo)를 구축해 운영하고 있습니다.  
+Claude Code와 Codex를 개발에 활용하고, 개인 AI Agent 시스템도 구축하고 운영합니다.
 
 #### 🌱 On the IaC & CI/CD side,
 Terraform 기반 IaC와 CI/CD를 실습하며, 인프라 구성부터 애플리케이션 배포까지 코드로 관리하는 방식에 관심을 넓혀가고 있습니다. 운영에서 쌓은 경험을 반복 가능한 자동화로 연결하고자 합니다.
