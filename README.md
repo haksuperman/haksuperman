@@ -27,6 +27,20 @@ Terraform 기반 IaC와 CI/CD를 실습하며, 인프라 구성부터 애플리�
 
 ----
 
+### 🚀 Featured Project
+
+#### [OpsFlow](https://github.com/haksuperman/opsflow-repo) · Jira 중심의 MSP 이슈 관리 자동화
+메일·헬프데스크·메신저·전화로 흩어져 들어오는 고객 요청을 Jira로 모으고, 후속 조치까지 팀이 함께 이어가기 위한 시스템입니다. 2026년 12월에 구축을 시작해 현재 팀 업무에 운영하고 있습니다.
+
+- **접수**: AI가 요청 내용으로 이슈 초안을 만들고, 사람이 검토한 뒤 Jira에 등록합니다.
+- **후속 조치**: 영업일 09:00 브리핑과 14:00 확인으로 챙겨야 할 이슈를 Slack에 알립니다.
+- **유사 이슈**: 새 이슈에 비슷한 과거·진행 중 이슈와 조치 방법을 댓글로 남깁니다.
+- **운영 원칙**: AI는 제안만 하고, 고객 응대와 이슈 종료는 엔지니어가 맡습니다.
+
+`n8n` `Jira Cloud` `OCI Generative AI` `Slack` `PostgreSQL` `Docker Compose`
+
+----
+
 ### 💪 Skills
 
 | Category | Tools |
@@ -35,6 +49,7 @@ Terraform 기반 IaC와 CI/CD를 실습하며, 인프라 구성부터 애플리�
 | **☸️ Containers & Orchestration** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) |
 | **🏗️ Infrastructure as Code** | ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square) |
 | **🔄 CI/CD** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) |
+| **🔗 Workflow Automation** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
 | **🔀 Version Control & Hosting** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 | **🐧 Systems & OS** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
 | **🐍 Languages & Scripting** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash / Shell](https://img.shields.io/badge/Bash_%2F_Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) |
